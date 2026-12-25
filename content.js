@@ -56,7 +56,7 @@ const lib=[
 ]],
 
 ['EEE-3508','Circuit Simulation Sessional',[
-['Manual','EEE-3508 lab manual, earlier edition','Same topics with the old numbers: eight experiments and a PCB final project','3508-lab-manual.pdf'],
+['Manual','EEE-3508 lab manual','Ten experiments, a soldering guide and the PCB final project','3508-lab-manual.pdf'],
 ['Notes','PCB design in Proteus','Lecture notes','3508-pcb-design-notes.pdf'],
 ['Sheet','Design and analysis of active filters','Low-pass, high-pass, band-pass and band-stop, with design examples','3508-active-filters-sheet.pdf'],
 ['Sheet','RC, RL and RLC circuits','Phase, frequency response, resonance and time constant','3508-rc-rl-rlc-sheet.pdf'],
