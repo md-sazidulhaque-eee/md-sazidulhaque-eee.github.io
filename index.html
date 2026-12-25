@@ -35,7 +35,7 @@ a:focus-visible,button:focus-visible,g:focus-visible{outline:2px solid var(--acc
 nav{display:flex;overflow-x:auto;scrollbar-width:none;gap:26px}
 nav a{flex:none;color:var(--mute);text-decoration:none;font-size:16px;padding:16px 0 13px;border-bottom:3px solid transparent}
 nav a:hover{color:var(--ink)}nav a[aria-current]{color:var(--acc);font-weight:700;border-color:var(--acc)}nav a:focus-visible{outline-offset:-3px}
-@media(max-width:860px){.top .in{display:block}.top .me{display:inline-block;padding:12px 0 0}nav{flex-wrap:wrap;gap:0 20px;padding-bottom:4px}nav a{padding:9px 0 6px;min-height:44px}}@media(max-width:560px){.top{position:static}}
+@media(max-width:1020px){.top .in{display:block}.top .me{display:inline-block;padding:12px 0 0}nav{flex-wrap:wrap;gap:0 20px;padding-bottom:4px}nav a{padding:9px 0 6px;min-height:44px}}@media(max-width:560px){.top{position:static}}
 
 .hero{display:grid;grid-template-columns:230px minmax(0,1fr);gap:clamp(24px,5vw,56px);align-items:center}.hero img{width:100%;height:auto;display:block;border-radius:8px;border:1px solid var(--line)}
 .demo{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,6fr);gap:clamp(24px,5vw,64px);align-items:center;margin-top:48px;padding-top:36px;border-top:1px solid var(--line)}.demo p{margin-top:8px}
@@ -102,25 +102,46 @@ footer{border-top:1px solid var(--line);font-size:15px;color:var(--mute)}footer 
 #gb td b{display:block}#gb td span{font-size:15.5px;color:var(--mute)}#gb .n{text-align:right;padding-right:0;font-variant-numeric:tabular-nums;width:76px}#gb td.n{white-space:nowrap}#gb .k{width:84px;white-space:nowrap;font-weight:700}
 #gb tr.ex td{background:var(--soft)}#gb tr.ex td:first-child{padding-left:10px}#gb tr.ex td.n{padding-right:8px}#gb tfoot td{font-weight:700;border-bottom:0}
 @media(max-width:600px){#gb .k{width:48px}#gb .n{width:62px}#gb th{font-size:14px}}#gb p{margin-top:12px}#gb .go2{margin-top:24px}
+
+#home .lead h2+p{margin-top:12px;color:inherit}
+.tab{scroll-margin-top:200px}
+.nx{align-items:center}
+.hs{border-top:1px solid var(--line);padding-top:32px;margin-top:clamp(36px,5vw,56px)}.hs>h2{font-size:clamp(24px,3vw,29px)}.hs .rows{margin-top:16px}.hs>p{margin-top:10px}
+#home .lead h2{font-size:clamp(24px,3vw,29px)}#home .lead{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
+.hub{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px 40px;align-items:center;background:var(--soft);border-radius:8px;padding:clamp(20px,3vw,32px);margin-top:clamp(36px,5vw,56px)}.hub p{margin-top:8px}.hub .go{margin-top:0}
+.pj{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 56px;margin-top:8px}.pj article{padding:22px 0;border-bottom:1px solid var(--line)}.pj p{margin-top:6px}.pj .ls{display:flex;flex-wrap:wrap;gap:4px 20px}.pj img{width:100%;height:auto;border-radius:6px;margin-bottom:14px}
+.pg{margin-top:44px}.pg>h3{font-size:22px}.pg>p{color:var(--mute);margin-top:4px}
+.nx{display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:clamp(40px,5vw,60px);padding-top:20px;border-top:1px solid var(--line)}.nx b{color:var(--mute);font-weight:500}.nx a{padding-block:4px}
+@media(max-width:820px){#home .lead,.pj,.hub{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
 <div class="top"><div class="in"><a class="me" href="#home">Md. Sazidul Haque</a>
-<nav aria-label="Main"><a href="#home">Home</a><a href="#research">Research</a><a href="#papers">Papers</a><a href="#teaching">Teaching</a><a href="#lectures">Lectures</a><a href="#experience">Experience</a><a href="#service">Service</a><a href="#contact">Contact</a></nav></div></div>
+<nav aria-label="Main"><a href="#home">Home</a><a href="#research">Research</a><a href="#papers">Papers</a><a href="#projects">Projects</a><a href="#teaching">Teaching</a><a href="#lectures">Lectures</a><a href="#experience">Experience</a><a href="#service">Service</a><a href="#contact">Contact</a></nav></div></div>
 <main>
 <section class="tab" id="home" data-tab><div class="in"><div class="hero"><img src="images/sazidul-haque.jpg" width="314" height="394" alt="Md. Sazidul Haque"><div>
 <h1>Md. Sazidul Haque</h1>
 <p class="role">Lecturer, Department of Electrical and Electronic Engineering<br>International Islamic University Chittagong</p>
 <p class="ad">Kumira, Chattogram 4318, Bangladesh<br><a href="mailto:sazzadsn_eee@iiuc.ac.bd">sazzadsn_eee@iiuc.ac.bd</a></p>
 <p class="pl"><a href="cv/CV_Md_Sazidul_Haque.pdf" data-pdf="Curriculum vitae">CV</a><a href="https://iiuc.ac.bd/web/fse/eee/faculty-and-staff/teacher/2765">IIUC profile</a><a href="https://orcid.org/0009-0006-1548-8522">ORCID</a><a href="https://scholar.google.com/citations?user=N-WOF9EAAAAJ">Google Scholar</a><a href="https://www.youtube.com/@md.sazzad336">YouTube</a></p>
+<div class="go"><a href="#teaching">Courses and lecture files</a><a href="lab-hub/">EEE Lab Hub</a></div>
 </div></div>
-<div class="lead"><div><h3>About</h3>
-<p>I teach measurement, microprocessors and circuit simulation at IIUC, and I am completing my M.Sc. in EEE at CUET. My research asks how a power system can stay secure after losing any single line, and what that security really costs.</p>
-<p><a href="#experience">Experience and education</a></p></div>
-<div><h3>Current work</h3><ul class="now">
+<div class="lead"><div><h2>About</h2>
+<p>I have been a faculty member of EEE at IIUC since January 2023. In 2026 I am teaching <a href="#guide/EEE-4827">Measurement and Instrumentation</a>, its <a href="#guide/EEE-4828">lab course</a> and <a href="#guide/EEE-3508">Circuit Simulation</a>. I have also taught digital electronics, microprocessors, electromagnetism, power systems and VLSI. Each of my <a href="#teaching">eleven courses</a> has its own page.</p>
+<p>I am completing my M.Sc. in EEE at CUET under Prof. Dr. Nur Mohammad. My <a href="#research">research</a> asks how a power system can stay secure after losing any single line, and what that security really costs.</p>
+<p>I prepare lab manuals, lecture sheets and recorded lectures for my students, and I keep them open to everyone in the <a href="#lectures">lecture library</a>. In the department I work on quality improvement and the syllabus, as listed under <a href="#service">academic service</a>.</p></div>
+<div><h2>Current work</h2><ul class="now">
 <li><a href="#research">M.Sc. thesis on secure power system operation</a><small>In progress, CUET</small></li>
 <li><a href="#papers">Paper on security-constrained optimal power flow</a><small>Submitted to ECCE 2027, October 2026</small></li>
-<li><a href="#teaching">Course guides and lecture files</a><small>For students, by course</small></li></ul></div></div>
+<li><a href="lab-hub/#research">Student research projects for EEE-4828</a><small>Optional projects with real sensors</small></li></ul></div></div>
+<div class="hs"><h2>Courses in 2026</h2><div class="rows" id="hc"></div><p><a href="#teaching">See all eleven courses</a></p></div>
+<div class="hub"><div><h2 style="font-size:clamp(24px,3vw,29px)">EEE Lab Hub</h2><p>An open website for my two lab courses, EEE-3508 and EEE-4828. It has a summary and practice questions for every experiment, calculators, and help for Proteus, Arduino and soldering.</p><p><a href="lab-hub/" style="overflow-wrap:anywhere">md-sazidulhaque-eee.github.io/lab-hub</a></p></div><div class="go"><a href="lab-hub/">Open the Lab Hub</a></div></div>
+<div class="hs"><h2>Selected projects</h2><div class="pj" id="hp"></div><p style="margin-top:18px"><a href="#projects">See all projects</a></p></div>
+<div class="hs"><div class="two"><div><h2 style="font-size:clamp(24px,3vw,29px)">Background</h2><ul class="tl">
+<li><div class="y">2024 to present</div><h3>Lecturer, EEE, IIUC</h3><p>Assistant Lecturer from January 2023</p></li>
+<li><div class="y">2023 to present</div><h3>M.Sc. in EEE, CUET</h3><p>Coursework complete, thesis in progress</p></li>
+<li><div class="y">2017 to 2022</div><h3>B.Sc. in EEE, CUET</h3><p>CGPA 3.70 out of 4</p></li></ul><p style="margin-top:18px"><a href="#experience">Full experience and education</a></p></div>
+<div><h2 style="font-size:clamp(24px,3vw,29px)">Get in touch</h2><p style="margin-top:20px">Students can write to me about a course, a lab or a project. Researchers are welcome to write about power system security, hydrogen and measurement.</p><p style="margin-top:12px"><a href="mailto:sazzadsn_eee@iiuc.ac.bd">sazzadsn_eee@iiuc.ac.bd</a></p><p style="margin-top:12px"><a href="#contact">All contact details</a></p></div></div></div>
 </div></section>
 <section class="tab" id="research" data-tab hidden><div class="in">
 <h2>Research</h2>
@@ -140,6 +161,7 @@ footer{border-top:1px solid var(--line);font-size:15px;color:var(--mute)}footer 
 <div class="under"><p class="stat" id="stat" aria-live="polite"></p><button id="reset" type="button" disabled>Restore</button></div>
 <p class="note">Illustrative network with sample values, solved live by DC power flow.</p>
 </div></div>
+<div class="nx"><b>Continue to</b><a href="#papers">Papers and theses</a><a href="#projects">Projects</a></div>
 </div></section>
 <section class="tab" id="papers" data-tab hidden><div class="in">
 <h2>Papers and theses</h2><p>Newest first. See also my <a href="https://scholar.google.com/citations?user=N-WOF9EAAAAJ">Google Scholar profile</a>.</p>
@@ -148,12 +170,20 @@ footer{border-top:1px solid var(--line);font-size:15px;color:var(--mute)}footer 
 <p>Md. Sazidul Haque and Nur Mohammad. International Conference on Electrical, Computer and Communication Engineering (ECCE 2027).</p></article></div><div class="yr"><h3>2022</h3><article class="pap"><span class="tag">Undergraduate thesis</span>
 <h3>Deep Learning Approach for Sleep Stage Classification: Comparative Analysis between RNN and GRU</h3>
 <p>With Rakayet Rafi. Department of EEE, CUET. Supervisor: Dr. Rashed Md. Murad Hasan.</p></article></div>
+<div class="nx"><b>Continue to</b><a href="#research">Research</a><a href="#projects">Projects</a></div>
+</div></section>
+<section class="tab" id="projects" data-tab hidden><div class="in">
+<h2>Projects</h2>
+<p>Teaching resources that I maintain, projects that I guide in my courses, and my own work as a student.</p>
+<div id="pl"></div>
+<div class="nx"><b>Continue to</b><a href="#teaching">Courses</a><a href="#research">Research</a><a href="lab-hub/">EEE Lab Hub</a></div>
 </div></section>
 <section class="tab" id="teaching" data-tab hidden><div class="in">
 <h2>Teaching</h2>
 <p style="margin-top:14px">Each course has its own page with the lecture files, the lecture plan, how marks are given and the books to read. The plans apply in every semester.</p>
 <p style="margin-top:14px"><a href="lab-hub/">Open the EEE Lab Hub</a> for the EEE-3508 and EEE-4828 labs: short summaries, calculators, practice questions and project ideas.</p>
 <div class="rows" id="courses"></div>
+<div class="nx"><b>Continue to</b><a href="#lectures">Lecture library</a><a href="lab-hub/">EEE Lab Hub</a><a href="#projects">Projects</a></div>
 </div></section>
 <section class="tab" id="guide" data-tab hidden><div class="in">
 <a class="back" href="#teaching">Back to all courses</a><div id="gb"></div>
@@ -163,6 +193,7 @@ footer{border-top:1px solid var(--line);font-size:15px;color:var(--mute)}footer 
 <p style="margin-top:14px">Slides, lab manuals, lecture sheets and recorded lectures from my courses. Files can be read here or downloaded. YouTube videos are open to everyone. Items marked IIUC account are on Google Drive. More on my <a href="https://www.youtube.com/@md.sazzad336">YouTube channel, Learn and Teach</a>.</p>
 <div class="fil" id="fil" role="group" aria-label="Filter lectures"></div>
 <div id="lib"></div>
+<div class="nx"><b>Continue to</b><a href="#teaching">Course pages</a><a href="lab-hub/">EEE Lab Hub</a></div>
 </div></section>
 <section class="tab" id="experience" data-tab hidden><div class="in">
 <div class="two">
@@ -177,11 +208,7 @@ footer{border-top:1px solid var(--line);font-size:15px;color:var(--mute)}footer 
 <li><div class="y">2016</div><h3>Higher Secondary Certificate</h3><p>Govt. Hazi Muhammad Mohsin College. GPA 5 out of 5.</p></li>
 <li><div class="y">2014</div><h3>Secondary School Certificate</h3><p>Saint Placid's School and College. GPA 5 out of 5.</p></li></ul></div>
 </div>
-<div class="pro"><h3>Student projects at CUET</h3><ul>
-<li>Electrical design of a five-storey building<small>2020</small></li>
-<li>Paired smart room lock and intruder alert circuit<small>2020</small></li>
-<li>500 kVA high-voltage transformer design<small>2019</small></li>
-<li>Brake failure indicator for vehicles<small>2018</small></li></ul></div>
+<div class="nx"><b>Continue to</b><a href="#service">Academic service</a><a href="#projects">Projects</a><a href="cv/CV_Md_Sazidul_Haque.pdf" data-pdf="Curriculum vitae">CV</a></div>
 </div></section>
 <section class="tab" id="service" data-tab hidden><div class="in">
 <h2>Academic service</h2>
@@ -190,6 +217,7 @@ footer{border-top:1px solid var(--line);font-size:15px;color:var(--mute)}footer 
 <li><b>Conferences</b><span>ICISET 2026: Member Secretary, Orientation of FSE Students; member, Announcement and Session Conduct<br>ICISET 2024: Member Secretary, Orientation of FSE Students; session moderator</span></li>
 <li><b>University events</b><span>IIUC Tech Fest 2025: Member Secretary, Docu Film Contest and Web Development committees<br>Divisional Science Olympiad: committee member</span></li>
 </ul>
+<div class="nx"><b>Continue to</b><a href="#experience">Experience and education</a><a href="#contact">Contact</a></div>
 </div></section>
 <section class="tab" id="contact" data-tab hidden><div class="in">
 <h2>Contact</h2><ul class="sv ct">
@@ -201,15 +229,20 @@ footer{border-top:1px solid var(--line);font-size:15px;color:var(--mute)}footer 
 </div></section>
 </main>
 <dialog id="rd" aria-labelledby="rt"><div class="bar"><h2 id="rt"></h2><span id="pg"></span><a id="dl" download>Download</a><button id="rc" type="button">Close</button></div><div id="pp" tabindex="0"></div></dialog>
-<footer><div class="in"><span>Md. Sazidul Haque, Department of EEE, IIUC</span><span>Last updated 24 December 2026</span></div></footer>
+<footer><div class="in"><span>Md. Sazidul Haque, Department of EEE, IIUC</span><span><a href="lab-hub/">EEE Lab Hub</a></span><span>Last updated 25 December 2026</span></div></footer>
 
 <script src="content.js"></script>
 <script src="guides.js"></script>
 <script>
-if(!Array.isArray(lib)||!Array.isArray(courses)||typeof G==="undefined")document.querySelector("main").insertAdjacentHTML("afterbegin",'<p style="max-width:none;margin:0;padding:16px 24px;background:#b04a22;color:#fff">There is a typing mistake in content.js or guides.js. Undo the last change to that file.</p>');
+if(typeof lib==="undefined"||typeof projects==="undefined"||!Array.isArray(lib)||!Array.isArray(courses)||typeof G==="undefined")document.querySelector("main").insertAdjacentHTML("afterbegin",'<p style="max-width:none;margin:0;padding:16px 24px;background:#b04a22;color:#fff">There is a typing mistake in content.js or guides.js. Undo the last change to that file.</p>');
 {
 const $=i=>document.getElementById(i);
-$('courses').innerHTML=courses.map(c=>`<a class="r" href="#guide/${c[0]}"><span class="c">${c[0]}</span><span class="t">${c[1]}<small>Taught ${c[2]}</small></span><span class="o">Open course</span></a>`).join('');
+const row=c=>`<a class="r" href="#guide/${c[0]}"><span class="c">${c[0]}</span><span class="t">${c[1]}<small>Taught ${c[2]}</small></span><span class="o">Open course</span></a>`;
+$('courses').innerHTML=courses.map(row).join('');
+$('hc').innerHTML=courses.filter(c=>homeCourses.includes(c[0])).map(row).join('');
+const pj=p=>`<article>${p[4]?`<img src="images/${p[4]}" alt="${p[0]}" loading="lazy">`:''}<span class="tag">${p[1]}</span><h3>${p[0]}</h3><p>${p[2]}</p>${p[3].length?`<p class="ls">${p[3].map(l=>`<a href="${l[1]}"${/\.pdf$/.test(l[1])?` data-pdf="${p[0]}"`:''}>${l[0]}</a>`).join('')}</p>`:''}</article>`;
+$('pl').innerHTML=projects.map(g=>`<div class="pg"><h3>${g[0]}</h3><p>${g[1]}</p><div class="pj">${g[2].map(pj).join('')}</div></div>`).join('');
+$('hp').innerHTML=projects.flatMap(g=>g[2]).filter(p=>homeProjects.includes(p[0])).map(pj).join('');
 
 const item=i=>`<li${i[3].endsWith('.pdf')?' class="dn"':''}><a ${i[3].endsWith('.pdf')?`href="lectures/${i[3]}" data-pdf="${i[1]}"`:i[3].startsWith('yt:')?`href="https://www.youtube.com/watch?v=${i[3].slice(3)}"`:`href="https://drive.google.com/file/d/${i[3]}/view"`}><span class="kd">${i[0]}</span><span class="nm">${i[1]}<span class="ds">${i[2]}${i[3].endsWith('.pdf')?'':i[3].startsWith('yt:')?' (YouTube)':' (IIUC account)'}</span></span></a>${i[3].endsWith('.pdf')?`<a class="dl" href="lectures/${i[3]}" download aria-label="Download ${i[1]}">Download</a>`:''}</li>`;
 let pick=lib[0][0];

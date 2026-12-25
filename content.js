@@ -34,6 +34,36 @@ const courses=[
 ['EEE-2408','Digital Electronics Sessional','Spring 2023 to Autumn 2025'],
 ['EEE-2301','Electronics I','Autumn 2024']];
 
+/* Courses shown on the home page */
+const homeCourses=['EEE-4827','EEE-4828','EEE-3508'];
+
+/* PROJECTS
+   Each project has these parts:
+   ['Title','Type and time','What it is and what you did',[['Link name','link']],'photo.jpg'],
+   If there is no link, write [] in its place. The photo is optional: upload it
+   into the "images" folder and write its file name as the last part. */
+const projects=[
+['Teaching resources','Open to every student and visitor.',[
+['EEE Lab Hub','Website, 2026','An open website for EEE-3508 and EEE-4828. It has a summary and practice questions with answers for every experiment, and calculators for the designs. It also has help for Proteus errors, Arduino and soldering, and ideas for student projects.',[['Open the Lab Hub','lab-hub/']]],
+['Lab manuals for two courses','Teaching material, 2026','The EEE-3508 manual moves from circuit theorems to designing and soldering a printed circuit board, in ten experiments. The EEE-4828 manual has eight sensor and meter experiments with Arduino programs. Students helped to improve both with their lab work.',[['EEE-3508 manual','lectures/3508-lab-manual.pdf'],['EEE-4828 manual','lectures/4828-lab-manual.pdf']]],
+['Learn and Teach','YouTube lectures','Recorded lectures on VLSI layout in Cadence, digital electronics and PCB design. The VLSI series starts from an inverter and goes on to NAND and XOR gates, with design rule and LVS checks.',[['YouTube channel','https://www.youtube.com/@md.sazzad336'],['Lecture library','#lectures']]],
+['Losing one line','Interactive demo','A five-bus power network that runs in the browser. Disconnect any line and a DC power flow shows at once whether the remaining lines can carry the load. It explains the question behind my thesis.',[['Try the demo','#research']]],
+]],
+['Projects I guide in my courses','What students build, and where to find the instructions.',[
+['Design and make your own PCB','EEE-3508','Students design, simulate, lay out, solder and test their own circuit board, then explain it at a demonstration.',[['Course page','#guide/EEE-3508'],['30 project ideas','lab-hub/#eee-3508']]],
+['Multi-sensor system for industry','EEE-4828','Students design a measuring system for a real industry in Bangladesh, with at least three different sensors. Groups who wish can choose a small research project with real sensors in its place.',[['Course page','#guide/EEE-4828'],['Research projects','lab-hub/#research']]],
+['Digital system in hardware','EEE-2408','Groups of three to five combine combinational and sequential logic in one working circuit, first in simulation and then on hardware.',[['Course page','#guide/EEE-2408'],['Instructions','lectures/2408-project-instructions.pdf']]],
+]],
+['My projects at CUET','Work from my B.Sc. in EEE, 2017 to 2022.',[
+['Sleep stage classification with deep learning','B.Sc. thesis, 2022','A comparison of two neural networks, RNN and GRU, for classifying sleep stages. With Rakayet Rafi, supervised by Dr. Rashed Md. Murad Hasan.',[['Papers and theses','#papers']]],
+['Electrical design of a five-storey building','Six-month project, 2020','An electrical design of a five-storey building.',[]],
+['Paired smart room lock and intruder alert','Two-month project, 2020','A room lock circuit paired with an alert for intruders.',[]],
+['500 kVA high-voltage transformer design','Six-month project, 2019','The design of a 500 kVA high-voltage transformer.',[]],
+['Brake failure indicator for vehicles','Six-month project, 2018','An indicator that warns of brake failure in a vehicle.',[]],
+]]];
+/* Projects shown on the home page (use the exact titles) */
+const homeProjects=['Lab manuals for two courses','Learn and Teach','Losing one line','Multi-sensor system for industry'];
+
 /* Lecture files, course by course */
 const lib=[
 ['EEE-4827','Measurement and Instrumentation',[
