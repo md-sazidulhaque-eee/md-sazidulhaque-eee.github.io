@@ -152,13 +152,13 @@ footer{border-top:1px solid var(--line);font-size:15px;color:var(--mute)}footer 
 <article class="pap"><span class="tag">M.Sc. thesis, in progress</span>
 <h3>Preventive and Corrective Security-Constrained Optimal Power Flow with Reserve Deliverability for Multi-Period Sector-Coupled Operation</h3>
 <p>Department of EEE, Chittagong University of Engineering and Technology (CUET). Supervisor: Prof. Dr. Nur Mohammad.</p>
-<p class="mute">Compares two ways of keeping a grid secure, paying in advance or acting after a fault, under the same rules, and studies whether reserve power can reach the place that needs it.</p></article>
+<p class="mute">About keeping a power system secure when a line or a power plant is lost. Details will follow after the degree is complete.</p></article>
 </div>
 <div class="int"><h3>Research interests</h3><ul>
 <li>Security-constrained optimal power flow</li><li>Preventive and corrective dispatch</li><li>Reserve deliverability</li><li>Hydrogen and sector coupling</li><li>Renewable energy integration</li><li>Sensors and photovoltaic monitoring</li></ul>
 </div>
 </div>
-<div class="demo"><div><h3>Losing one line</h3><p>This small network shows the question behind my research. Select any line to disconnect it and see whether the remaining lines can still carry the power.</p></div><div>
+<div class="demo"><div><h3>Losing one line</h3><p>This small network shows the N-1 rule, a basic idea in power systems: the grid must stay safe after losing any one line. Select a line to disconnect it and see whether the remaining lines can still carry the power.</p></div><div>
 <svg id="net" viewBox="0 0 690 470" role="group" aria-label="Five-bus power network. Select a line to disconnect it."></svg>
 <div class="under"><p class="stat" id="stat" aria-live="polite"></p><button id="reset" type="button" disabled>Restore</button></div>
 <p class="note">Illustrative network with sample values, solved live by DC power flow.</p>
@@ -237,7 +237,7 @@ footer{border-top:1px solid var(--line);font-size:15px;color:var(--mute)}footer 
 <dialog id="rd" aria-labelledby="rt"><div class="bar"><h2 id="rt"></h2><span id="pg"></span><a id="dl" download>Download</a><button id="rc" type="button">Close</button></div><div id="pp" tabindex="0"></div></dialog>
 <footer><div class="in"><span>Md. Sazidul Haque, Department of EEE, IIUC</span></div></footer>
 
-<script src="content.js?v=251226c"></script>
+<script src="content.js?v=261226a"></script>
 <script src="guides.js?v=251226b"></script>
 <script>
 if(typeof lib==="undefined"||typeof projects==="undefined"||!Array.isArray(lib)||!Array.isArray(courses)||typeof G==="undefined")document.querySelector("main").insertAdjacentHTML("afterbegin",'<p style="max-width:none;margin:0;padding:16px 24px;background:#b04a22;color:#fff">There is a typing mistake in content.js or guides.js. Undo the last change to that file.</p>');
@@ -322,7 +322,7 @@ $('rc').addEventListener('click',()=>$('rd').close());
 $('rd').addEventListener('close',()=>{job++;$('pp').innerHTML=''});
 
 /* ---- Five-bus network: DC power flow, equal line reactances ---- */
-const L=[[0,1,100],[0,3,130],[0,4,130],[1,2,110],[2,3,145],[3,4,90]],P=[240,-100,160,-185,-115];
+const L=[[0,1,100],[0,3,130],[0,4,130],[1,2,110],[2,3,145],[3,4,90]],P=[230,-90,150,-170,-120];
 const path=['M170 95H470','M150 95L330 375','M110 95V335','M530 95V325','M520 325L390 375','M270 375L130 335'];
 const mid=[[320,95],[252,252],[110,215],[530,215],[462,350],[196,355]];
 const bus=[[80,95,190],[450,95,570],[490,325,590],[250,375,410],[50,335,150]];
@@ -338,7 +338,7 @@ function draw(){const f=flow(),over=[];
   return `<g class="ln ${k===out?'out':''} ${o?'over':''} ${f[k]<0?'rev':''}" tabindex="0" role="button" data-k="${k}" aria-pressed="${k===out}" aria-label="Line ${nm(k)}, ${k===out?'disconnected':v+' megawatts'}"><path class="hit" d="${path[k]}"/><path class="w" d="${path[k]}"/><path class="d" d="${path[k]}"/><rect class="bg" x="${mid[k][0]-34}" y="${mid[k][1]-17}" width="68" height="34" rx="4"/><text x="${mid[k][0]}" y="${mid[k][1]+8}" text-anchor="middle">${k===out?'open':v}</text></g>`}).join('');
  const gen=(x,y,s,t)=>`<path d="M${x} ${y}V${y+s*34}" stroke="var(--ink)" stroke-width="4"/><circle cx="${x}" cy="${y+s*52}" r="19" fill="none" stroke="var(--ink)" stroke-width="4"/><path d="M${x-10} ${y+s*52}q5 -11 10 0t10 0" fill="none" stroke="var(--ink)" stroke-width="3"/><text x="${x+30}" y="${y+s*52+8}">${t}</text>`;
  const load=(x,y,s,t)=>`<path d="M${x} ${y}V${y+s*38}" stroke="var(--ink)" stroke-width="4"/><path d="M${x-11} ${y+s*36}h22l-11 ${s*18}z" fill="var(--ink)"/><text x="${x+22}" y="${y+s*42+8}">${t}</text>`;
- $('net').innerHTML=lines+gen(110,95,-1,'240 MW')+load(490,95,-1,'100 MW')+gen(560,325,1,'160 MW')+load(330,375,1,'185 MW')+load(70,335,1,'')+`<text x="70" y="416" text-anchor="middle">115 MW</text>`+bus.map((b,i)=>`<path d="M${b[0]} ${b[1]}H${b[2]}" stroke="var(--ink)" stroke-width="11"/><text x="${[56,592,612,232,30][i]}" y="${b[1]+8}" text-anchor="middle">${i+1}</text>`).join('');
+ $('net').innerHTML=lines+gen(110,95,-1,'230 MW')+load(490,95,-1,'90 MW')+gen(560,325,1,'150 MW')+load(330,375,1,'170 MW')+load(70,335,1,'')+`<text x="70" y="416" text-anchor="middle">120 MW</text>`+bus.map((b,i)=>`<path d="M${b[0]} ${b[1]}H${b[2]}" stroke="var(--ink)" stroke-width="11"/><text x="${[56,592,612,232,30][i]}" y="${b[1]+8}" text-anchor="middle">${i+1}</text>`).join('');
  $('stat').innerHTML=out<0?'All six lines are in service and every flow is within its limit.':over.length?`Line ${nm(out)} is out. <b>Line ${over.map(nm).join(' and line ')} ${over.length>1?'are':'is'} overloaded</b>, so this dispatch is not N-1 secure.`:`Line ${nm(out)} is out and the remaining lines carry the load within their limits.`;
  $('reset').disabled=out<0}
 const trip=k=>{out=out===k?-1:k;draw();$('net').querySelector(`[data-k="${k}"]`).focus({preventScroll:true})};
