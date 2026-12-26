@@ -105,6 +105,8 @@ footer{border-top:1px solid var(--line);font-size:15px;color:var(--mute)}footer 
 
 #home .lead h2+p{margin-top:12px;color:inherit}
 .tab{scroll-margin-top:200px}
+.flow{margin-block:44px}.flow ol{list-style:none;margin:18px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:34px;counter-reset:f}.flow li{position:relative;border:1px solid var(--line,#d5dcdd);border-radius:8px;padding:16px;display:grid;gap:6px;align-content:start;font-size:16px;line-height:1.45}.flow li+li::before{content:"";position:absolute;left:-23px;top:50%;width:10px;height:10px;border:solid currentColor;border-width:2px 2px 0 0;transform:translateY(-50%) rotate(45deg)}
+@media(max-width:900px){.flow ol{grid-template-columns:minmax(0,1fr);gap:28px}.flow li+li::before{left:50%;top:-20px;transform:translateX(-50%) rotate(135deg)}}
 .hero .fld{margin-top:10px}
 .nx{align-items:center}
 .hs{border-top:1px solid var(--line);padding-top:32px;margin-top:clamp(36px,5vw,56px)}.hs>h2{font-size:clamp(24px,3vw,29px)}.hs .rows{margin-top:16px}.hs>p{margin-top:10px}
@@ -158,6 +160,7 @@ footer{border-top:1px solid var(--line);font-size:15px;color:var(--mute)}footer 
 <li>Security-constrained optimal power flow</li><li>Preventive and corrective dispatch</li><li>Reserve deliverability</li><li>Hydrogen and sector coupling</li><li>Renewable energy integration</li><li>Sensors and photovoltaic monitoring</li></ul>
 </div>
 </div>
+<div class="flow"><h3>How the study works</h3><ol><li><b>Model the system</b><span>The network, power plants, demand, renewable energy and hydrogen, hour by hour</span></li><li><b>Remove one part at a time</b><span>N-1 security: the grid must survive the loss of any single line or unit</span></li><li><b>Plan in two ways</b><span>Preventive: pay in advance. Corrective: act after the fault.</span></li><li><b>Check the reserve</b><span>Can reserve power reach the place that needs it?</span></li><li><b>Compare</b><span>Cost and security of both plans, under the same rules</span></li></ol></div>
 <div class="demo"><div><h3>Losing one line</h3><p>This small network shows the question behind my research. Select any line to disconnect it and see whether the remaining lines can still carry the power.</p></div><div>
 <svg id="net" viewBox="0 0 690 470" role="group" aria-label="Five-bus power network. Select a line to disconnect it."></svg>
 <div class="under"><p class="stat" id="stat" aria-live="polite"></p><button id="reset" type="button" disabled>Restore</button></div>
