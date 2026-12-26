@@ -61,7 +61,7 @@ w:['Light frees charge carriers in the LDR, so its resistance falls.','NTC stand
 n:[['Thermistor resistance at 25 °C','kΩ'],['Thermistor resistance at 50 °C','kΩ'],['Divider output at 50 °C','V'],['Bridge output at 50 °C','V']]},
 m1:{o:['Read a temperature from an LM35.','Explain how a gas sensor changes its output.','Compare a linear sensor with a non-linear one.'],
 b:['Calculate the LM35 output at 25 °C and 75 °C.','Add the MQ-4 library to Proteus.'],
-s:'Never test a gas sensor with an open flame or by filling a room with gas. The MQ-4 heater also gets hot.',
+s:'Never test a gas sensor with a flame, a lighter or cooking gas. The MQ-4 heater also gets hot.',
 w:['The LM35 gives 10 mV for each °C: 420 / 10 = 42 °C.','Methane reacts on the hot sensing layer and lets more current pass.','The sensing layer reacts well only when it is hot.','Its output rises by the same 10 mV for every degree.'],
 n:[['LM35 output at 25 °C','mV'],['LM35 output at 50 °C','mV'],['LM35 output at 75 °C','mV'],['MQ-4 output','V']]},
 m2:{o:['Show a number on a seven-segment display.','Show text on a 16×2 LCD.','Choose a resistor for an LED segment.'],
